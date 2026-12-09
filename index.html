@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>By.Stezzy · Balloon & Party Décor</title>
+<meta name="description" content="Balloon garlands, arches and party décor for baby showers, birthdays and corporate events in San Diego.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bystezzy.github.io/">
+<meta property="og:title" content="By.Stezzy · Balloon & Party Décor">
+<meta property="og:description" content="Baby showers, birthdays & corporate events in San Diego. Tap to save my contact.">
+<meta property="og:image" content="https://bystezzy.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F0E6">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F6F0E6; --paper:#FBF7F0; --navy:#1F2A4D; --navy-2:#2B3963;
+    --gold:#B8924A; --gold-soft:#E7D7B5; --ink:#1B1B1F; --muted:#6B6458;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--cream);color:var(--ink);font:400 16px/1.5 'Jost',system-ui,sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:460px;margin:0 auto;padding:28px 18px calc(36px + env(safe-area-inset-bottom))}
+  header{text-align:center}
+  .logo{width:min(300px,78%);height:auto;display:block;margin:6px auto 4px}
+  .tag{font:500 13px/1.4 'Jost',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:6px 0 0}
+  .tag b{color:var(--gold);font-weight:500}
+
+  .hero{margin:22px auto 0;width:86%;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;
+        border:3px solid var(--paper);box-shadow:0 0 0 1px var(--gold-soft),0 14px 30px -14px rgba(31,42,77,.45)}
+  .hero img{width:100%;height:100%;object-fit:cover;display:block}
+
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:26px 0 0}
+  .btn{display:flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:0 16px;border-radius:14px;
+       font:500 16px 'Jost',sans-serif;letter-spacing:.02em;text-decoration:none;cursor:pointer;border:0;
+       transition:transform .15s ease, box-shadow .15s ease}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .primary{grid-column:1/-1;background:var(--navy);color:#fff;box-shadow:0 10px 22px -12px rgba(31,42,77,.8);min-height:60px;font-size:17px}
+  .primary small{display:block;font-size:12px;opacity:.75;letter-spacing:.04em;font-weight:400}
+  .soft{background:var(--paper);color:var(--navy);box-shadow:inset 0 0 0 1px var(--gold-soft)}
+  .ig{grid-column:1/-1;background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--gold)}
+
+  .minor{display:flex;justify-content:center;gap:22px;margin:16px 0 0}
+  .minor button{background:none;border:0;padding:6px 2px;font:500 14px 'Jost',sans-serif;color:var(--muted);
+       text-decoration:underline;text-decoration-color:var(--gold-soft);text-underline-offset:4px;cursor:pointer}
+
+  h2{font:500 30px/1.1 'Cormorant Garamond',serif;text-align:center;margin:40px 0 4px;color:var(--navy)}
+  h2 .s{font-family:'Great Vibes',cursive;font-size:38px;color:var(--gold);font-weight:400}
+  .events{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+  .events li{background:var(--paper);border-radius:999px;padding:8px 16px;font-size:15px;color:var(--navy);box-shadow:inset 0 0 0 1px var(--gold-soft)}
+  .what{text-align:center;color:var(--muted);font-size:15px;margin:14px 6px 0}
+
+  .gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:20px 0 0}
+  .gallery figure{margin:0;aspect-ratio:3/4.4;border-radius:999px 999px 10px 10px;overflow:hidden;
+       box-shadow:0 0 0 1px var(--gold-soft)}
+  .gallery img{width:100%;height:100%;object-fit:cover;display:block}
+
+  .book{margin:40px 0 0;background:var(--navy);color:#fff;border-radius:22px;padding:26px 22px;text-align:center}
+  .book .s{font:400 40px/1 'Great Vibes',cursive;color:var(--gold-soft)}
+  .book p{margin:8px 0 18px;opacity:.85;font-size:15px}
+  .book .btn{background:var(--cream);color:var(--navy);width:100%}
+
+  footer{text-align:center;color:var(--muted);font-size:13px;margin:26px 0 0;letter-spacing:.06em}
+
+  /* QR overlay */
+  .qr{position:fixed;inset:0;background:var(--cream);display:none;flex-direction:column;align-items:center;justify-content:center;
+      padding:24px;text-align:center;z-index:10}
+  .qr.on{display:flex}
+  .qr img.l{width:220px;height:auto}
+  .qr .code{width:min(72vw,300px);aspect-ratio:1;background:#fff;padding:18px;border-radius:18px;margin:22px 0 14px;
+      box-shadow:0 0 0 1px var(--gold-soft)}
+  .qr .code img{width:100%;height:100%;display:block}
+  .qr p{margin:0;color:var(--navy);font:500 18px 'Jost',sans-serif}
+  .qr .close{margin-top:26px;background:none;border:0;color:var(--muted);font:500 15px 'Jost',sans-serif;text-decoration:underline;cursor:pointer}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;
+      padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <img class="logo" src="img/logo.png" alt="By.Stezzy" width="1027" height="342">
+    <p class="tag">Balloon &amp; party décor <b>·</b> San Diego</p>
+  </header>
+
+  <div class="hero"><img src="img/arch.jpg" alt="Navy, gold and cream balloon garland on a Happy Birthday arch backdrop" width="1200" height="1500"></div>
+
+  <nav class="actions" aria-label="Contact">
+    <a class="btn primary" href="by-stezzy.vcf" download="By.Stezzy.vcf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M19 8v6M16 11h6"/></svg>
+      <span>Save my contact</span>
+    </a>
+    <a class="btn soft" href="sms:+16199573221">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>
+      Text
+    </a>
+    <a class="btn soft" href="tel:+16199573221">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+      Call
+    </a>
+    <a class="btn ig" href="https://instagram.com/by.stezzy" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      @by.stezzy
+    </a>
+  </nav>
+
+  <div class="minor">
+    <button type="button" id="showQr">Show my QR code</button>
+    <button type="button" id="share">Share this card</button>
+  </div>
+
+  <h2>What I <span class="s">decorate</span></h2>
+  <ul class="events">
+    <li>Baby showers</li><li>Birthdays</li><li>Corporate events</li>
+  </ul>
+  <p class="what">Balloon garlands, arch backdrops, themed props and signs, designed for your theme and built on site.</p>
+
+  <div class="gallery">
+    <figure><img src="img/garland.jpg" alt="Navy, green and cream balloon garland" loading="lazy" width="1200" height="1500"></figure>
+    <figure><img src="img/arch-close.jpg" alt="Gold and navy balloon cluster with chrome orbs" loading="lazy" width="1200" height="1500"></figure>
+    <figure><img src="img/treat-cart.jpg" alt="White treat cart with rocking horse and green balloons" loading="lazy" width="1200" height="1502"></figure>
+  </div>
+
+  <section class="book">
+    <div class="s">Now booking</div>
+    <p>Tell me your date and your theme. I'll design the setup around it.</p>
+    <a class="btn" href="https://ig.me/m/by.stezzy" target="_blank" rel="noopener">Message me on Instagram</a>
+  </section>
+
+  <footer>By.Stezzy · San Diego, CA</footer>
+</main>
+
+<div class="qr" id="qr" role="dialog" aria-label="QR code">
+  <img class="l" src="img/logo.png" alt="By.Stezzy">
+  <div class="code"><img src="img/qr.svg" alt="QR code for bystezzy.github.io"></div>
+  <p>Scan to save my contact</p>
+  <button class="close" type="button" id="closeQr">Close</button>
+</div>
+<div class="toast" id="toast">Link copied</div>
+
+<script>
+  const qr=document.getElementById('qr');
+  document.getElementById('showQr').onclick=()=>qr.classList.add('on');
+  document.getElementById('closeQr').onclick=()=>qr.classList.remove('on');
+  qr.onclick=e=>{ if(e.target===qr) qr.classList.remove('on'); };
+  document.getElementById('share').onclick=async()=>{
+    const data={title:'By.Stezzy · Balloon & Party Décor',text:'Balloon & party décor in San Diego',url:'https://bystezzy.github.io/'};
+    try{
+      if(navigator.share){ await navigator.share(data); return; }
+      await navigator.clipboard.writeText(data.url);
+      const t=document.getElementById('toast'); t.classList.add('on'); setTimeout(()=>t.classList.remove('on'),1800);
+    }catch(e){}
+  };
+</script>
+</body>
+</html>
