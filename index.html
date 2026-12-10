@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>By.Stezzy · Balloon & Party Décor</title>
-<meta name="description" content="Balloon garlands, arches and party décor for baby showers, birthdays and corporate events in San Diego.">
+<meta name="description" content="Balloon garlands, arches, party décor and table &amp; chair rentals for baby showers, birthdays and corporate events in San Diego.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bystezzy.github.io/">
 <meta property="og:title" content="By.Stezzy · Balloon & Party Décor">
@@ -58,6 +58,14 @@
   .events{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 0;padding:0;list-style:none}
   .events li{background:var(--paper);border-radius:999px;padding:8px 16px;font-size:15px;color:var(--navy);box-shadow:inset 0 0 0 1px var(--gold-soft)}
   .what{text-align:center;color:var(--muted);font-size:15px;margin:14px 6px 0}
+
+  .rent{margin:30px 0 0;background:var(--paper);border-radius:22px;padding:22px 20px 22px;text-align:center;
+       box-shadow:inset 0 0 0 1px var(--gold-soft)}
+  .rent-art{width:100%;max-width:300px;height:auto;display:block;margin:0 auto}
+  .rent h3{font:500 26px/1.1 'Cormorant Garamond',serif;color:var(--navy);margin:12px 0 0}
+  .rent h3 .s{font-family:'Great Vibes',cursive;font-size:34px;color:var(--gold);font-weight:400}
+  .rent p{color:var(--muted);font-size:15px;margin:8px 4px 16px}
+  .rent .btn{width:100%;background:var(--cream)}
 
   .gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:20px 0 0}
   .gallery figure{margin:0;aspect-ratio:3/4.4;border-radius:999px 999px 10px 10px;overflow:hidden;
@@ -124,6 +132,39 @@
     <li>Baby showers</li><li>Birthdays</li><li>Corporate events</li>
   </ul>
   <p class="what">Balloon garlands, arch backdrops, themed props and signs, designed for your theme and built on site.</p>
+
+  <section class="rent">
+    <svg class="rent-art" viewBox="0 0 340 190" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <!-- floor line -->
+      <path d="M20 176 H320" stroke="#E7D7B5" stroke-width="2"/>
+      <!-- table with draped cloth -->
+      <path d="M100 92 H240" stroke="#1F2A4D" stroke-width="3"/>
+      <path d="M100 92 C 98 120, 96 150, 92 172 H248 C 244 150, 242 120, 240 92" fill="#FBF7F0" stroke="#1F2A4D" stroke-width="3"/>
+      <path d="M128 96 C 127 125, 125 150, 122 172 M170 96 V172 M212 96 C 213 125, 215 150, 218 172" stroke="#E7D7B5" stroke-width="2"/>
+      <!-- centerpiece balloons -->
+      <path d="M170 90 V58" stroke="#B8924A" stroke-width="1.5"/>
+      <circle cx="160" cy="42" r="13" fill="#1F2A4D"/>
+      <circle cx="181" cy="38" r="13" fill="#B8924A"/>
+      <circle cx="171" cy="22" r="12" fill="#F2E9DA" stroke="#E7D7B5" stroke-width="1.5"/>
+      <!-- left chair (chiavari style) -->
+      <g stroke="#B8924A" stroke-width="3">
+        <path d="M44 70 V176 M74 70 V120 M44 120 H82 M82 120 V176 M74 120 L82 120"/>
+        <path d="M44 70 H74 M44 84 H74 M44 98 H74"/>
+        <path d="M52 70 V120 M60 70 V120 M67 70 V120" stroke-width="1.6"/>
+        <path d="M44 150 H82" stroke-width="2"/>
+      </g>
+      <!-- right chair, mirrored -->
+      <g stroke="#B8924A" stroke-width="3" transform="translate(340 0) scale(-1 1)">
+        <path d="M44 70 V176 M74 70 V120 M44 120 H82 M82 120 V176 M74 120 L82 120"/>
+        <path d="M44 70 H74 M44 84 H74 M44 98 H74"/>
+        <path d="M52 70 V120 M60 70 V120 M67 70 V120" stroke-width="1.6"/>
+        <path d="M44 150 H82" stroke-width="2"/>
+      </g>
+    </svg>
+    <h3>Table &amp; chair <span class="s">rentals</span></h3>
+    <p>Add tables and chairs to your setup, or rent them on their own. Tell me how many you need.</p>
+    <a class="btn soft" href="sms:+16199573221?&body=Hi%21%20I%27d%20like%20to%20rent%20tables%20and%20chairs.%0ADate%3A%20%0AHow%20many%20tables%3A%20%0AHow%20many%20chairs%3A%20">Ask about rentals</a>
+  </section>
 
   <div class="gallery">
     <figure><img src="img/garland.jpg" alt="Navy, green and cream balloon garland" loading="lazy" width="1200" height="1500"></figure>
